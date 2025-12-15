@@ -4,7 +4,7 @@ const App = () => {
 
 const jobOpenings = [
   {
-    brandLogo: "https://logo.clearbit.com/meta.com",
+    brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNbpIfA-_GwTVZBVlpCvdIcLVOsCxn4BmqHA&s",
     companyName: "Meta",
     datePosted: "5 days ago",
     post: "Frontend Engineer",
@@ -14,7 +14,7 @@ const jobOpenings = [
     location: "Mumbai, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/apple.com",
+    brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvh-j7HsTHJ8ZckknAoiZMx9VcFmsFkv72g&s",
     companyName: "Apple",
     datePosted: "2 weeks ago",
     post: "UI/UX Designer",
@@ -24,7 +24,7 @@ const jobOpenings = [
     location: "Bengaluru, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/amazon.com",
+    brandLogo: "https://upload.wikimedia.org/wikipedia/commons/d/de/Amazon_icon.png",
     companyName: "Amazon",
     datePosted: "10 days ago",
     post: "Software Development Engineer",
@@ -34,7 +34,7 @@ const jobOpenings = [
     location: "Hyderabad, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/netflix.com",
+    brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_7c5ntMMlh2vFkMrDUU6bHBj5WdV3h1gH9w&s",
     companyName: "Netflix",
     datePosted: "3 weeks ago",
     post: "Backend Engineer",
@@ -44,7 +44,7 @@ const jobOpenings = [
     location: "Delhi, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/google.com",
+    brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJg75LWB1zIJt1VTZO7O68yKciaDSkk3KMdw&s",
     companyName: "Google",
     datePosted: "1 week ago",
     post: "Data Analyst",
@@ -54,7 +54,7 @@ const jobOpenings = [
     location: "Pune, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/microsoft.com",
+    brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZY3em0nxG9iw7lNQSJy-H5o5yaD88CE-tUA&s",
     companyName: "Microsoft",
     datePosted: "4 days ago",
     post: "Cloud Engineer",
@@ -64,7 +64,7 @@ const jobOpenings = [
     location: "Noida, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/tesla.com",
+    brandLogo: "https://www.clipartmax.com/png/middle/17-174448_txtloan-sign-in-tesla-logo.png",
     companyName: "Tesla",
     datePosted: "10 weeks ago",
     post: "AI Research Assistant",
@@ -74,7 +74,7 @@ const jobOpenings = [
     location: "Bengaluru, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/nvidia.com",
+    brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTByPVEfMZ4ogFV_WJj-NbEWib1ypJv-po9nQ&s",
     companyName: "NVIDIA",
     datePosted: "8 days ago",
     post: "Machine Learning Engineer",
@@ -94,7 +94,7 @@ const jobOpenings = [
     location: "Chennai, India"
   },
   {
-    brandLogo: "https://logo.clearbit.com/oracle.com",
+    brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIP5KTNtwE18A_XpYzFj5Usn-x2j0ZsyED2A&s",
     companyName: "Oracle",
     datePosted: "3 days ago",
     post: "Product Manager",
